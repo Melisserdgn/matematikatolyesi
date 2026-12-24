@@ -522,6 +522,26 @@ h2 {
   line-height: 1.8;
 }
 
+.program-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 28px;
+  padding: 0;
+  list-style: none;
+}
+
+.program-list li {
+  border: 1px solid #cfdce6;
+  border-radius: 999px;
+  background: #ffffff;
+  padding: 11px 20px;
+  color: var(--navy);
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
