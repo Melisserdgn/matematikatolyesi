@@ -3,12 +3,40 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Matematiği birlikte keşfedelim. Online matematik dersleri, konu videoları ve öğrenci yorumları."
-    />
-    <meta name="theme-color" content="#f8f6f1" />
-    <title>Matematik Atölyesi — Birlikte başarabiliriz</title>
+    <meta name="description" content="6–12. sınıf öğrencileri için online matematik dersleri. LGS ve AYT hazırlığı, temelden başlayan anlatım ve kişiye özel çalışma planı. WhatsApp'tan hemen yazın." />
+    <meta name="theme-color" content="#002d54" />
+    <title>Online Matematik Dersleri | LGS, AYT, 6–12. Sınıf – Matematik Atölyesi</title>
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://mervenurgok.vercel.app/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="image/apple-touch-icon.png" />
+
+    <!-- WhatsApp ve sosyal medya paylaşım önizlemesi -->
+    <meta property="og:url" content="https://mervenurgok.vercel.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:site_name" content="Matematik Atölyesi" />
+    <meta property="og:title" content="Online Matematik Dersleri | LGS, AYT, 6–12. Sınıf – Matematik Atölyesi" />
+    <meta property="og:description" content="6–12. sınıf öğrencileri için online matematik dersleri. LGS ve AYT hazırlığı, temelden başlayan anlatım ve kişiye özel çalışma planı. WhatsApp'tan hemen yazın." />
+    <meta property="og:image" content="https://mervenurgok.vercel.app/image/paylasim.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google için işletme bilgileri -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "Matematik Atölyesi",
+        "url": "https://mervenurgok.vercel.app/",
+        "image": "https://mervenurgok.vercel.app/image/paylasim.jpg",
+        "description": "6–12. sınıf öğrencileri için online matematik dersleri, LGS ve AYT matematik hazırlığı.",
+        "telephone": "+905528898370",
+        "sameAs": ["https://www.instagram.com/mngmatematik/"],
+        "knowsAbout": ["Matematik", "LGS matematik", "AYT matematik"]
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -31,7 +59,8 @@
       <nav class="main-nav" aria-label="Ana menü">
         <a href="#dersler">Dersler</a>
         <a href="#videolar">Videolar</a>
-        <a href="#yorumlar">Öğrenci yorumları</a>
+        <a href="#yorumlar">Yorumlar</a>
+        <a href="#sss">Sık sorulanlar</a>
         <a class="nav-cta" href="#iletisim">İletişime geç <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
@@ -39,14 +68,14 @@
     <main>
       <section class="hero section-wrap" id="anasayfa">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> Matematik, birlikte daha kolay</div>
-          <h1>Her soru,<br />yeni bir <span>başlangıç.</span></h1>
+          <div class="eyebrow"><span class="eyebrow-dot"></span> 6–12. sınıf online matematik dersleri</div>
+          <h1>Matematikte her soru yeni bir <span>başlangıç.</span></h1>
           <p>
-            Ezberlemeden, gerçekten anlayarak öğren. Kendi hızında ilerle, merak ettiğin
-            her şeyi birlikte keşfedelim.
+            Ezberlemeden, gerçekten anlayarak öğren. Temelden başlayalım; okul derslerine,
+            LGS'ye ve AYT'ye senin hızında birlikte hazırlanalım.
           </p>
           <div class="hero-actions">
-            <a class="button button-dark" href="#dersler">Dersleri keşfet <span aria-hidden="true">↗</span></a>
+            <a class="button button-dark whatsapp-link" href="https://wa.me/905528898370" target="_blank" rel="noopener">WhatsApp'tan yaz <span aria-hidden="true">↗</span></a>
             <a class="text-link" href="#videolar"><span class="play-icon" aria-hidden="true">▶</span> Videolara göz at</a>
           </div>
           <div class="hero-note">
@@ -56,10 +85,14 @@
         </div>
         <div class="hero-art">
           <div class="photo-frame">
-            <img
-              src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
-              alt="Sınıfta öğrenirken birlikte çalışan öğrenciler"
-            />
+            <div class="hero-gallery" role="group" aria-label="Matematik Atölyesi'nden öğrenme anları">
+              <img src="image/93bcd6b1-e978-4aae-b862-b0cacb89165c.jpg" alt="Öğrencilerle matematik çalışması" width="1344" height="756" fetchpriority="high" />
+              <img src="image/34e3088b-c5e4-42ce-b3ba-8cc622a628f2.jpg" alt="Birlikte soru çözen öğrenciler" width="864" height="1152" decoding="async" />
+              <img src="image/dbc9ab3e-a1a3-4232-8fac-c06fc8d3142e.jpg" alt="Masa başında matematik çalışma anı" width="1152" height="864" decoding="async" />
+              <img src="image/254b652c-fa2c-4fd2-8122-c0056c441d2d.jpg" alt="Bireysel ders çalışma" width="1152" height="864" decoding="async" />
+              <img src="image/ce3a3f6e-5696-4fdc-96d6-e5ce5974c489.jpg" alt="Atölyede birlikte öğrenme" width="1152" height="864" decoding="async" />
+              <img src="image/1a2d88d0-6177-48b5-a502-2f4bca7c1f01.jpg" alt="Öğrenme sürecinden bir an" width="1152" height="884" decoding="async" />
+            </div>
             <div class="photo-label">
               <span class="label-icon" aria-hidden="true">✦</span>
               <span><strong>Öğrenmek</strong><small>kendine inanmakla başlar</small></span>
@@ -113,84 +146,244 @@
             <span class="card-number">03 / PAYLAŞ</span>
             <span class="feature-icon" aria-hidden="true">✳</span>
             <h3>Soru sormaktan çekinme</h3>
-            <p>Öğrenci alanında düşüncelerini paylaş, sorularını sor ve birlikte gelişelim.</p>
-            <a href="#yorumlar">Öğrenci alanına git <span aria-hidden="true">↗</span></a>
+            <p>Öğrenci deneyimlerini incele, sorularını sor ve birlikte gelişelim.</p>
+            <a href="#yorumlar">Öğrenci yorumlarına git <span aria-hidden="true">↗</span></a>
             <span class="card-doodle" aria-hidden="true">∞</span>
           </article>
         </div>
       </section>
 
-      <section class="video-section" id="videolar">
-        <div class="section-wrap">
-          <div class="section-heading video-heading">
-            <div>
-              <div class="eyebrow"><span class="eyebrow-dot"></span> İzle, öğren, tekrar et</div>
-              <h2>Konu konu,<br /><span>yan yana.</span></h2>
-            </div>
-            <div class="video-heading-side">
-              <p>Video derslerini buradan paylaşabilirsin. Yeni bir anlatım eklemek için videonu seç.</p>
-              <button class="button button-dark upload-trigger" type="button">
-                <span aria-hidden="true">＋</span> Video ekle
-              </button>
-            </div>
+  <section class="video-section" id="videolar">
+  <div class="section-wrap">
+    <div class="section-heading video-heading">
+      <div>
+        <div class="eyebrow"><span class="eyebrow-dot"></span> Kısa videolar</div>
+        <h2>Önce izle,<br /><span>sonra tanışalım.</span></h2>
+      </div>
+      <div class="video-heading-side">
+        <p>Derslerin nasıl ilerlediğini, seviyeni nasıl belirlediğimizi ve verimli çalışmanın yollarını yarımşar dakikada anlatıyorum.</p>
+      </div>
+    </div>
+
+    <div class="video-showcase">
+      <!-- Sol: Büyük Ana Oynatıcı -->
+      <div class="video-player-stage">
+        <div class="stage-frame">
+          <video id="main-video-player" controls playsinline preload="none" poster="image/video1-kapak.jpg" src="video/video1.mp4"></video>
+        </div>
+        <div class="stage-meta">
+          <div>
+            <span class="stage-kicker" id="main-video-kicker">Video 01</span>
+            <h3 id="main-video-title">Genel Bilgilendirme</h3>
           </div>
-          <div class="upload-admin" id="upload-admin" hidden>
-            <form class="admin-login-form" id="admin-login-form">
-              <div>
-                <label for="admin-email">Yönetici e-postası</label>
-                <input id="admin-email" name="email" type="email" autocomplete="username" required />
+        </div>
+      </div>
+
+      <!-- Sağ: Seçilebilir Ders Listesi (6 Video) -->
+      <div class="video-playlist" role="group" aria-label="Video listesi">
+        <button class="playlist-item is-active" type="button" aria-pressed="true" data-src="video/video1.mp4" data-kicker="Video 01" data-title="Genel Bilgilendirme">
+          <span class="playlist-thumb">
+            <img src="image/video1-kapak.jpg" alt="" width="576" height="1024" loading="lazy" />
+            <span class="thumb-play" aria-hidden="true">▶</span>
+          </span>
+          <span class="playlist-info">
+            <small>Video 01</small>
+            <strong>Genel Bilgilendirme</strong>
+          </span>
+        </button>
+
+        <button class="playlist-item" type="button" aria-pressed="false" data-src="video/video2.mp4" data-kicker="Video 02" data-title="Ders Çalışmanın Kodları">
+          <span class="playlist-thumb">
+            <img src="image/video2-kapak.jpg" alt="" width="576" height="1024" loading="lazy" />
+            <span class="thumb-play" aria-hidden="true">▶</span>
+          </span>
+          <span class="playlist-info">
+            <small>Video 02</small>
+            <strong>Ders Çalışmanın Kodları</strong>
+          </span>
+        </button>
+
+        <button class="playlist-item" type="button" aria-pressed="false" data-src="video/video3.mp4" data-kicker="Video 03" data-title="Konuyu Algılama ve Öğrenme Süreci">
+          <span class="playlist-thumb">
+            <img src="image/video3-kapak.jpg" alt="" width="576" height="1024" loading="lazy" />
+            <span class="thumb-play" aria-hidden="true">▶</span>
+          </span>
+          <span class="playlist-info">
+            <small>Video 03</small>
+            <strong>Konuyu Algılama ve Öğrenme Süreci</strong>
+          </span>
+        </button>
+
+        <button class="playlist-item" type="button" aria-pressed="false" data-src="video/video4.mp4" data-kicker="Video 04" data-title="Seviye Belirleme">
+          <span class="playlist-thumb">
+            <img src="image/video4-kapak.jpg" alt="" width="576" height="1024" loading="lazy" />
+            <span class="thumb-play" aria-hidden="true">▶</span>
+          </span>
+          <span class="playlist-info">
+            <small>Video 04</small>
+            <strong>Seviye Belirleme</strong>
+          </span>
+        </button>
+
+        <button class="playlist-item" type="button" aria-pressed="false" data-src="video/video5.mp4" data-kicker="Video 05" data-title="Eğitim Süreci">
+          <span class="playlist-thumb">
+            <img src="image/video5-kapak.jpg" alt="" width="576" height="1024" loading="lazy" />
+            <span class="thumb-play" aria-hidden="true">▶</span>
+          </span>
+          <span class="playlist-info">
+            <small>Video 05</small>
+            <strong>Eğitim Süreci</strong>
+          </span>
+        </button>
+
+        <button class="playlist-item" type="button" aria-pressed="false" data-src="video/video6.mp4" data-kicker="Video 06" data-title="Matematik Ders Alma Süreci ve Nedeni">
+          <span class="playlist-thumb">
+            <img src="image/video6-kapak.jpg" alt="" width="576" height="1024" loading="lazy" />
+            <span class="thumb-play" aria-hidden="true">▶</span>
+          </span>
+          <span class="playlist-info">
+            <small>Video 06</small>
+            <strong>Matematik Ders Alma Süreci ve Nedeni</strong>
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+      <!-- Birlikte Başardıklarımız / Otomatik Kayan Öğrenci Yorumları -->
+      <section class="testimonials-section" id="yorumlar" aria-label="Öğrenci yorumları">
+        <div class="testimonials-heading">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Öğrenci deneyimleri</div>
+          <h2>Birlikte <span>başardıklarımız.</span></h2>
+        </div>
+
+        <div class="testimonials-marquee">
+          <div class="testimonials-track">
+            <article class="testimonial-card">
+              <div class="testimonial-stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+              <p class="testimonial-text">
+                Matematiği önceden hiç sevmezdim çünkü konuları anlamakta zorlanıyordum. Temelden başlayarak ilerledik ve artık soruları çok daha rahat çözebiliyorum. Gerçekten çok faydasını gördüm.
+              </p>
+              <div class="testimonial-author">
+                <strong>Ayşe A.</strong>
+                <span>7. Sınıf</span>
               </div>
-              <div>
-                <label for="admin-password">Şifre</label>
-                <input id="admin-password" name="password" type="password" autocomplete="current-password" required />
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+              <p class="testimonial-text">
+                Derslerde anlamadığım konuları tekrar tekrar anlatmaları çok güzel. Özellikle kesirler ve problemler konusunda kendimi geliştirdim. Matematik artık eskisi kadar zor gelmiyor.
+              </p>
+              <div class="testimonial-author">
+                <strong>Leyla T.</strong>
+                <span>8. Sınıf</span>
               </div>
-              <button class="button button-dark" type="submit">Giriş yap</button>
-            </form>
-            <button class="admin-logout" id="admin-logout" type="button" hidden>Oturumu kapat</button>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+              <p class="testimonial-text">
+                LGS hazırlığında matematikte çok fazla eksiğim vardı. Düzenli derslerle eksiklerimi tamamladım. Soru çözme hızım ve kendime güvenim arttı.
+              </p>
+              <div class="testimonial-author">
+                <strong>Pınar Ş.</strong>
+                <span>6. Sınıf</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+              <p class="testimonial-text">
+                Daha önce matematik derslerinde çekiniyordum. Şimdi anlamadığım yerleri rahatça sorabiliyorum. Derslerin anlaşılır ve eğlenceli olması çok güzel.
+              </p>
+              <div class="testimonial-author">
+                <strong>Bahar P.</strong>
+                <span>7. Sınıf</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+              <p class="testimonial-text">
+                Temel konulardan başlayarak ilerlemek benim için çok iyi oldu. Önceden yapamadığım soruları şimdi kendim çözebiliyorum. Çok memnunum.
+              </p>
+              <div class="testimonial-author">
+                <strong>Ahmet T.</strong>
+                <span>9. Sınıf</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+              <p class="testimonial-text">
+                Liseye başladığımda matematik konularında zorlanıyordum. Temelimi güçlendirmek için ders almaya başladım. Konuları daha iyi anlamamı sağladı ve derslere bakış açım değişti.
+              </p>
+              <div class="testimonial-author">
+                <strong>Elif D.</strong>
+                <span>10. Sınıf</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+              <p class="testimonial-text">
+                Özellikle problemler ve fonksiyonlar konusunda çok eksiğim vardı. Konuların adım adım anlatılması ve bol soru çözülmesi sayesinde artık çok daha iyiyim.
+              </p>
+              <div class="testimonial-author">
+                <strong>Can A.</strong>
+                <span>11. Sınıf</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+              <p class="testimonial-text">
+                AYT matematik için hazırlanmaya başladığımda birçok konuyu unuttuğumu fark ettim. Önce eksiklerimi tamamladık, sonra yeni nesil sorulara geçtik. Çok verimli bir eğitim oldu.
+              </p>
+              <div class="testimonial-author">
+                <strong>Nisa Y.</strong>
+                <span>12. Sınıf</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-stars" role="img" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+              <p class="testimonial-text">
+                Matematiği ezberleyerek değil, mantığını anlayarak öğrenmeye başladım. Anlamadığım konular üzerinde tekrar durulması benim için çok faydalı oldu. Kesinlikle güzel bir eğitim süreci.
+              </p>
+              <div class="testimonial-author">
+                <strong>İrem M.</strong>
+                <span>10. Sınıf</span>
+              </div>
+            </article>
           </div>
-          <input id="video-upload" class="visually-hidden" type="file" accept="video/*" multiple />
-          <div class="video-grid" id="video-grid">
-            <div class="video-empty" id="video-empty">
-              <span class="empty-play" aria-hidden="true">▶</span>
-              <strong>İlk videonu ekle</strong>
-              <span>Seçtiğin videolar bu tarayıcıda önizlenir.</span>
-              <button class="text-link upload-trigger" type="button">Bilgisayardan video seç <span aria-hidden="true">↗</span></button>
-            </div>
-          </div>
-          <p class="video-status" id="video-status" role="status" aria-live="polite"></p>
-          <p class="upload-note">Supabase bağlantısı kurulduğunda videolar herkese açık depoya yüklenir; bağlantı yoksa bu cihazda önizlenir.</p>
         </div>
       </section>
 
-      <section class="section-wrap comments-section" id="yorumlar">
-        <div class="comments-intro">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> Öğrenci köşesi</div>
-          <h2>Senin fikrin<br /><span>değerli.</span></h2>
-          <p>
-            Derslerle ilgili düşüncelerini paylaşabilir, arkadaşlarına ilham verebilirsin.
-            İlk yorumu sen bırak!
-          </p>
-          <div class="comment-decoration" aria-hidden="true">“</div>
+      <section class="section-wrap faq-section" id="sss">
+        <div class="faq-heading">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Sık sorulanlar</div>
+          <h2>Aklında<br /><span>soru kalmasın.</span></h2>
+          <p>Aradığın cevap burada yoksa WhatsApp'tan yazabilirsin.</p>
         </div>
-        <div class="comments-panel">
-          <form id="comment-form" class="comment-form">
-            <label for="student-name">Adın</label>
-            <input id="student-name" name="name" type="text" maxlength="40" placeholder="Nasıl hitap edelim?" required />
-            <label for="student-comment">Yorumun</label>
-            <textarea id="student-comment" name="comment" rows="4" maxlength="500" placeholder="Düşüncelerini bizimle paylaş..." required></textarea>
-            <div class="form-footer">
-              <span id="char-count">0 / 500</span>
-              <button class="button button-dark" type="submit">Yorumu paylaş <span aria-hidden="true">↗</span></button>
-            </div>
-            <p class="privacy-note">Paylaşılan yorumlar herkese açık görünür. Lütfen kişisel veya özel bilgi yazma.</p>
-            <p class="form-status" id="comment-status" role="status" aria-live="polite"></p>
-          </form>
-          <div class="comment-list" id="comment-list" aria-live="polite">
-            <div class="no-comments" id="no-comments">
-              <span aria-hidden="true">✳</span>
-              <p>Henüz yorum yok. Güzel bir başlangıç yapmaya ne dersin?</p>
-            </div>
-          </div>
+        <div class="faq-list">
+          <details open>
+            <summary>Hangi sınıflara matematik dersi veriliyor?</summary>
+            <p>6. sınıftan 12. sınıfa kadar ortaokul ve lise öğrencileriyle çalışıyoruz. Okul konularının yanında LGS ve AYT matematik hazırlığı da yapıyoruz.</p>
+          </details>
+          <details>
+            <summary>Matematik temelim zayıf, yine de başlayabilir miyim?</summary>
+            <p>Evet. Önce seviyeni belirliyor, eksik konuları tamamlıyor, sonra yeni konulara ve yeni nesil sorulara geçiyoruz.</p>
+          </details>
+          <details>
+            <summary>Dersler nasıl ilerliyor?</summary>
+            <p>Konuyu adım adım anlatıyor, ardından bol soru çözerek pekiştiriyoruz. Takıldığın yerlerin üzerinden tekrar geçiyoruz.</p>
+          </details>
+          <details>
+            <summary>Ders ücreti ve uygun saatler için ne yapmalıyım?</summary>
+            <p>Sınıfını ve hedefini <a class="whatsapp-link" href="https://wa.me/905528898370" target="_blank" rel="noopener">WhatsApp'tan yazman</a> yeterli. Sana uygun planı birlikte konuşalım.</p>
+          </details>
         </div>
       </section>
 
@@ -202,19 +395,19 @@
             <p>Dersler, çalışma planı ya da aklına takılanlar… Bana yaz, birlikte konuşalım.</p>
           </div>
           <div class="contact-links">
-            <a class="contact-link whatsapp-link" href="https://wa.me/" target="_blank" rel="noreferrer">
-              <span class="contact-icon" aria-hidden="true">↗</span>
+            <a class="contact-link whatsapp-link" href="https://wa.me/905528898370" target="_blank" rel="noopener">
+              <span class="contact-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3-.4-4.300-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.200s.9 2.500 1.100 2.700c.1.2 1.900 2.800 4.500 3.900 1.700.7 2.300.8 3.100.6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200 0-.1-.2-.2-.4-.3Z"/></svg></span>
               <span><small>WhatsApp</small><strong>Mesaj gönder</strong></span>
               <span class="contact-arrow" aria-hidden="true">↗</span>
             </a>
-            <a class="contact-link email-link" href="mailto:">
-              <span class="contact-icon" aria-hidden="true">✉</span>
+            <a class="contact-link email-link" href="mailto:mervegokk26@icloud.com">
+              <span class="contact-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span>
               <span><small>E-posta</small><strong>E-posta gönder</strong></span>
               <span class="contact-arrow" aria-hidden="true">↗</span>
             </a>
-            <a class="contact-link instagram-link" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
-              <span class="contact-icon" aria-hidden="true">◎</span>
-              <span><small>Instagram</small><strong>Bizi takip et</strong></span>
+            <a class="contact-link instagram-link" href="https://www.instagram.com/mngmatematik/" target="_blank" rel="noopener">
+              <span class="contact-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.500 6.500h.01"/></svg></span>
+              <span><small>Instagram</small><strong>@mngmatematik</strong></span>
               <span class="contact-arrow" aria-hidden="true">↗</span>
             </a>
           </div>
@@ -228,7 +421,9 @@
         <span>Matematik <strong>Atölyesi</strong></span>
       </a>
       <span>Merakla öğren, güvenle ilerle.</span>
-      <span>© <span id="current-year"></span> Matematik Atölyesi</span>
+      <span>© <span id="current-year">2026</span> Matematik Atölyesi</span>
     </footer>
+
+    <a class="whatsapp-float whatsapp-link" href="https://wa.me/905528898370" target="_blank" rel="noopener" aria-label="WhatsApp'tan mesaj gönder"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3-.4-4.300-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.200s.9 2.500 1.100 2.700c.1.2 1.900 2.800 4.500 3.900 1.700.7 2.300.8 3.100.6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200 0-.1-.2-.2-.4-.3Z"/></svg></a>
   </body>
 </html>

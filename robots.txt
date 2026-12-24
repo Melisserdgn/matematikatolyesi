@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mervenurgok.vercel.app/sitemap.xml
